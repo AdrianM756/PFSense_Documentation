@@ -45,6 +45,12 @@ When brought back to the Firewall: Rules page, notice the warning message. Selec
 <img width="1019" height="394" alt="image" src="https://github.com/user-attachments/assets/85341322-ef3d-494f-9989-88a617edf98f" />
 <br>
 
+If we then try to perform a ping coming from the WAN side, should be able to not recieve a reply back. on the image below, we are trying to ping a device from the 172.16.1.0/28 network.
+
+<br>
+<img width="342" height="56" alt="image" src="https://github.com/user-attachments/assets/9d9dec44-ac77-40ac-a459-5ef1468fc94a" />
+<br>
+
 
 
 
