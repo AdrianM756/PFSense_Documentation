@@ -39,7 +39,11 @@ Leave all other options as defaults. Click the Save button located towards the b
 <img width="370" height="127" alt="image" src="https://github.com/user-attachments/assets/7ee19766-0c20-40be-9a23-f7e1cb687aac" />
 <br>
 
+When brought back to the Firewall: Rules page, notice the warning message. Select Apply Changes.
 
+<br>
+<img width="1019" height="394" alt="image" src="https://github.com/user-attachments/assets/85341322-ef3d-494f-9989-88a617edf98f" />
+<br>
 
 
 
